@@ -1,0 +1,35 @@
+{
+  "company": "Oficina Aurora Ltda",
+  "document": "12345678000199",
+  "balanceCents": 25000000,
+  "pixKeys": [
+    {
+      "type": "cnpj",
+      "value": "12345678000199",
+      "owner": "Oficina Aurora Ltda"
+    },
+    {
+      "type": "email",
+      "value": "financeiro@aurora.example",
+      "owner": "Oficina Aurora Ltda"
+    }
+  ],
+  "cards": [
+    { "last4": "4321", "brand": "Visa", "status": "active", "holder": "Oficina Aurora Ltda" },
+    { "last4": "1098", "brand": "Elo", "status": "active", "holder": "Oficina Aurora Ltda" }
+  ],
+  "boletos": [
+    { "id": "bol-1", "payer": "Mercado Silva", "amountCents": 150000, "dueDate": "2026-12-28", "status": "open" },
+    { "id": "bol-2", "payer": "Padaria Norte", "amountCents": 89000, "dueDate": "2026-12-30", "status": "open" }
+  ],
+  "statement": [
+    { "id": "st-1", "description": "PIX recebido Mercado Silva", "amountCents": 150000, "direction": "credit" },
+    { "id": "st-2", "description": "Tarifa de boleto", "amountCents": -250, "direction": "debit" },
+    { "id": "st-3", "description": "Folha parcial", "amountCents": -420000, "direction": "debit" }
+  ],
+  "fees": { "pixCents": 0, "boletoCents": 250, "tedCents": 990 },
+  "openFinanceLinks": [
+    { "institution": "Banco Norte", "consent": "active", "balanceCents": 800000 },
+    { "institution": "Banco Sul", "consent": "required", "balanceCents": null }
+  ]
+}

@@ -1,0 +1,35 @@
+name: Bug
+description: Relate um comportamento incorreto reproduzível
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Descrição
+      description: O que aconteceu e o que era esperado?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Como reproduzir
+      description: Liste passos mínimos usando apenas dados fictícios.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Ambiente
+      description: Sistema operacional, commit, runtimes e modo de execução.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Segurança
+      options:
+        - label: O relato não contém credenciais nem dados reais.
+          required: true
+        - label: Este relato não descreve uma vulnerabilidade explorável.
+          required: true

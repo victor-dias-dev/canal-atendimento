@@ -1,0 +1,17 @@
+{
+  "name": "canal-atendimento",
+  "private": true,
+  "version": "0.2.0",
+  "description": "Referência open source de um canal financeiro com BFF .NET, agente Python, LangGraph, MCP e React",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev:web": "npm --prefix apps/web run dev",
+    "build:web": "npm --prefix apps/web run build",
+    "test:python": "cd apps/py && python -m pytest",
+    "test:dotnet": "dotnet test apps/bff/Banco.Canal.sln",
+    "check": "npm run build:web && npm run test:dotnet"
+  }
+}

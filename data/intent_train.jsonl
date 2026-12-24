@@ -1,0 +1,96 @@
+{"text":"quero fazer um pix de 150 reais","intent":"pix_transfer"}
+{"text":"transfere 50 via pix para maria@email.com","intent":"pix_transfer"}
+{"text":"manda pix agora","intent":"pix_transfer"}
+{"text":"preciso enviar dinheiro por pix","intent":"pix_transfer"}
+{"text":"pix de 200 para chave cpf","intent":"pix_transfer"}
+{"text":"transferência pix urgente","intent":"pix_transfer"}
+{"text":"enviar 99,90 no pix","intent":"pix_transfer"}
+{"text":"faz um pix pra mim","intent":"pix_transfer"}
+{"text":"quero pixar 300 reais","intent":"pix_transfer"}
+{"text":"pix para telefone 11999998888","intent":"pix_transfer"}
+{"text":"envia pix de 1000","intent":"pix_transfer"}
+{"text":"transferir por pix hoje","intent":"pix_transfer"}
+{"text":"pix agora mesmo","intent":"pix_transfer"}
+{"text":"mandar grana pix","intent":"pix_transfer"}
+{"text":"pagar com pix para joao","intent":"pix_transfer"}
+{"text":"fazer transferencia pix","intent":"pix_transfer"}
+{"text":"pix de dez reais","intent":"pix_transfer"}
+{"text":"enviar pix cpf 123","intent":"pix_transfer"}
+{"text":"quero enviar pix","intent":"pix_transfer"}
+{"text":"transferencia instantanea pix","intent":"pix_transfer"}
+{"text":"pix valor 250","intent":"pix_transfer"}
+{"text":"manda 80 no pix","intent":"pix_transfer"}
+{"text":"pix para email teste@mail.com","intent":"pix_transfer"}
+{"text":"envie pix 45 reais","intent":"pix_transfer"}
+{"text":"pix chave aleatoria","intent":"pix_transfer"}
+{"text":"transferencia pix confirmar","intent":"pix_transfer"}
+{"text":"bloquear meu cartão","intent":"card_block"}
+{"text":"perdi o cartão bloqueia","intent":"card_block"}
+{"text":"roubaram meu cartão bloquear","intent":"card_block"}
+{"text":"bloqueio temporário do cartão","intent":"card_block"}
+{"text":"trava o cartão de crédito","intent":"card_block"}
+{"text":"cartão sumiu bloqueia agora","intent":"card_block"}
+{"text":"bloquear cartão final 4321","intent":"card_block"}
+{"text":"impedir uso do cartão","intent":"card_block"}
+{"text":"bloqueio cartão débito","intent":"card_block"}
+{"text":"cartão clonado bloquear","intent":"card_block"}
+{"text":"suspende meu cartão","intent":"card_block"}
+{"text":"bloqueia o visa","intent":"card_block"}
+{"text":"cartão extraviado","intent":"card_block"}
+{"text":"quero bloquear cartão virtual","intent":"card_block"}
+{"text":"bloquear plastico urgente","intent":"card_block"}
+{"text":"quero cancelar minha conta","intent":"account_cancel"}
+{"text":"encerrar conta corrente","intent":"account_cancel"}
+{"text":"fechar conta no banco","intent":"account_cancel"}
+{"text":"cancelamento de conta","intent":"account_cancel"}
+{"text":"não quero mais ser cliente","intent":"account_cancel"}
+{"text":"encerra minha conta por favor","intent":"account_cancel"}
+{"text":"quero dar baixa na conta","intent":"account_cancel"}
+{"text":"fechamento de conta digital","intent":"account_cancel"}
+{"text":"cancelar conta sem taxas","intent":"account_cancel"}
+{"text":"processo para cancelar conta","intent":"account_cancel"}
+{"text":"encerramento conta conjunta","intent":"account_cancel"}
+{"text":"quero sair do banco","intent":"account_cancel"}
+{"text":"baixa de conta corrente","intent":"account_cancel"}
+{"text":"cancelar relacionamento bancário","intent":"account_cancel"}
+{"text":"fechar tudo e cancelar conta","intent":"account_cancel"}
+{"text":"qual limite do pix","intent":"faq_rag"}
+{"text":"prazo do pix cair","intent":"faq_rag"}
+{"text":"como funciona chave pix","intent":"faq_rag"}
+{"text":"tarifa manutenção conta","intent":"faq_rag"}
+{"text":"como contestar fatura","intent":"faq_rag"}
+{"text":"horário atendimento humano","intent":"faq_rag"}
+{"text":"devolver pix recebido","intent":"faq_rag"}
+{"text":"diferença ted e pix","intent":"faq_rag"}
+{"text":"saldo para cancelar conta","intent":"faq_rag"}
+{"text":"isenção de tarifa","intent":"faq_rag"}
+{"text":"senha no chat é golpe","intent":"faq_rag"}
+{"text":"fatura vencimento mínimo","intent":"faq_rag"}
+{"text":"resgate investimento cancelamento","intent":"faq_rag"}
+{"text":"tempo análise contestação","intent":"faq_rag"}
+{"text":"tipos de chave pix","intent":"faq_rag"}
+{"text":"falar com atendente","intent":"human_handoff"}
+{"text":"quero humano","intent":"human_handoff"}
+{"text":"me transfere para pessoa","intent":"human_handoff"}
+{"text":"atendimento humano por favor","intent":"human_handoff"}
+{"text":"operador agora","intent":"human_handoff"}
+{"text":"não estou entendendo fala com alguém","intent":"human_handoff"}
+{"text":"preciso de especialista","intent":"human_handoff"}
+{"text":"chama um gerente","intent":"human_handoff"}
+{"text":"atendente do banco","intent":"human_handoff"}
+{"text":"suporte humano","intent":"human_handoff"}
+{"text":"pessoa real no chat","intent":"human_handoff"}
+{"text":"quero falar com gerente de conta","intent":"human_handoff"}
+{"text":"me coloca na fila do atendente","intent":"human_handoff"}
+{"text":"transferir para central","intent":"human_handoff"}
+{"text":"atendimento presencial agendar","intent":"human_handoff"}
+{"text":"bom dia","intent":"unknown"}
+{"text":"obrigado","intent":"unknown"}
+{"text":"tchau","intent":"unknown"}
+{"text":"kkk","intent":"unknown"}
+{"text":"???","intent":"unknown"}
+{"text":"como vai","intent":"unknown"}
+{"text":"legal","intent":"unknown"}
+{"text":"aham","intent":"unknown"}
+{"text":"ok entendi","intent":"unknown"}
+{"text":"valeu","intent":"unknown"}

@@ -1,0 +1,18 @@
+{"text":"quero fazer um pix de 150 reais (teste)","intent":"pix_transfer"}
+{"text":"transfere 50 via pix para maria@email.com (teste)","intent":"pix_transfer"}
+{"text":"manda pix agora (teste)","intent":"pix_transfer"}
+{"text":"bloquear meu cartão (teste)","intent":"card_block"}
+{"text":"perdi o cartão bloqueia (teste)","intent":"card_block"}
+{"text":"roubaram meu cartão bloquear (teste)","intent":"card_block"}
+{"text":"quero cancelar minha conta (teste)","intent":"account_cancel"}
+{"text":"encerrar conta corrente (teste)","intent":"account_cancel"}
+{"text":"fechar conta no banco (teste)","intent":"account_cancel"}
+{"text":"qual limite do pix (teste)","intent":"faq_rag"}
+{"text":"prazo do pix cair (teste)","intent":"faq_rag"}
+{"text":"como funciona chave pix (teste)","intent":"faq_rag"}
+{"text":"falar com atendente (teste)","intent":"human_handoff"}
+{"text":"quero humano (teste)","intent":"human_handoff"}
+{"text":"me transfere para pessoa (teste)","intent":"human_handoff"}
+{"text":"bom dia (teste)","intent":"unknown"}
+{"text":"obrigado (teste)","intent":"unknown"}
+{"text":"tchau (teste)","intent":"unknown"}

@@ -1,0 +1,17 @@
+[
+  {"id": "r01", "query": "quanto tempo demora um PIX cair na conta", "expectedChunkPrefix": "pix-prazo"},
+  {"id": "r02", "query": "posso cancelar conta com dinheiro ainda lá", "expectedChunkPrefix": "cancelamento-saldo"},
+  {"id": "r03", "query": "bloqueio temporário diferente de cancelar o cartão", "expectedChunkPrefix": "cartao-bloqueio"},
+  {"id": "r04", "query": "como aumentar limite do pix à noite", "expectedChunkPrefix": "pix-limites"},
+  {"id": "r05", "query": "devolver pix que recebi por engano", "expectedChunkPrefix": "pix-devolucao"},
+  {"id": "r06", "query": "o que preciso fazer antes de encerrar conta", "expectedChunkPrefix": "cancelamento-conta"},
+  {"id": "r07", "query": "banco pede senha no whatsapp", "expectedChunkPrefix": "seguranca-senha"},
+  {"id": "r08", "query": "cartão roubado contestar compra", "expectedChunkPrefix": "cartao-perda"},
+  {"id": "r09", "query": "tipos de chave pix cpf email", "expectedChunkPrefix": "pix-chave"},
+  {"id": "r10", "query": "fatura cartão vencimento mínimo juros", "expectedChunkPrefix": "cartao-fatura"},
+  {"id": "r11", "query": "horário chat humano atendente", "expectedChunkPrefix": "atendimento-horario"},
+  {"id": "r12", "query": "isenção tarifa manutenção conta", "expectedChunkPrefix": "tarifas-pacote"},
+  {"id": "r13", "query": "resgatar investimento antes fechar conta", "expectedChunkPrefix": "investimentos-resgate"},
+  {"id": "r14", "query": "diferença ted e pix rapidez", "expectedChunkPrefix": "ted-doc"},
+  {"id": "r15", "query": "contestar lançamento na fatura prazo", "expectedChunkPrefix": "contestacao"}
+]

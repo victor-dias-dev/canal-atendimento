@@ -1,0 +1,22 @@
+{"text":"emitir lote de boletos da planilha","intent":"boleto_batch"}
+{"text":"subir xml da nota e gerar boletos","intent":"boleto_batch"}
+{"text":"lote de cobrança por planilha","intent":"boleto_batch"}
+{"text":"processar boletos em lote","intent":"boleto_batch"}
+{"text":"boletos da nfe em xml","intent":"boleto_batch"}
+{"text":"quero mandar um lote de boletos","intent":"boleto_batch"}
+{"text":"cobrança em massa pela planilha","intent":"boleto_batch"}
+{"text":"importar planilha de boletos","intent":"boleto_batch"}
+{"text":"transferir pelo open finance","intent":"open_finance"}
+{"text":"trazer saldo do banco norte","intent":"open_finance"}
+{"text":"consentimento open finance","intent":"open_finance"}
+{"text":"pagar usando a conta do outro banco","intent":"open_finance"}
+{"text":"inicia transferência open finance de 200","intent":"open_finance"}
+{"text":"vínculo com o banco sul","intent":"open_finance"}
+{"text":"open finance para a oficina","intent":"open_finance"}
+{"text":"consultar saldo multibanco","intent":"open_finance"}
+{"text":"ver extrato da conta","intent":"statement"}
+{"text":"mostra o extrato","intent":"statement"}
+{"text":"lançamentos recentes","intent":"statement"}
+{"text":"quero exportar o extrato","intent":"statement"}
+{"text":"busca no extrato de pix","intent":"statement"}
+{"text":"últimos débitos da conta","intent":"statement"}

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "pix-limites",
+    "title": "Limites de PIX no aplicativo",
+    "topic": "pix",
+    "content": "O limite diário de PIX para pessoa física no horário diurno costuma ser maior que o limite noturno. O cliente pode consultar e pedir ajuste no menu Segurança > Meus limites. Aumentos acima do teto padrão passam por análise e podem levar até 24 horas úteis. Transferências acima do limite disponível são recusadas antes de debitar a conta."
+  },
+  {
+    "id": "pix-chave",
+    "title": "Tipos de chave PIX",
+    "topic": "pix",
+    "content": "Chave PIX pode ser CPF, e-mail, telefone ou chave aleatória. Antes de confirmar, o sistema mostra o nome parcial do recebedor para o pagador conferir. Chave errada ou inexistente gera erro sem débito. Para receber, o cliente cadastra a chave no menu PIX > Minhas chaves."
+  },
+  {
+    "id": "pix-prazo",
+    "title": "Prazo de compensação PIX",
+    "topic": "pix",
+    "content": "PIX entre contas do mesmo banco e entre bancos diferentes liquida em segundos, 24 horas por dia. Se aparecer status pendente, aguarde alguns minutos antes de tentar de novo. Em falha de comunicação, verifique o extrato: não repita a operação sem conferir se o débito já ocorreu."
+  },
+  {
+    "id": "pix-devolucao",
+    "title": "Devolução de PIX",
+    "topic": "pix",
+    "content": "O recebedor pode devolver um PIX recebido em até 90 dias pelo menu de detalhes da transação. O pagador original não consegue estornar sozinho se o valor já foi creditado na conta destino. Para golpe ou fraude, o cliente deve registrar contestação pelo canal oficial e guardar comprovantes."
+  },
+  {
+    "id": "cartao-bloqueio",
+    "title": "Bloqueio temporário de cartão",
+    "topic": "cartao",
+    "content": "Bloqueio temporário impede novas compras e saques, mas mantém o cartão ativo para desbloqueio rápido. Diferente do cancelamento definitivo, que emite nova via. O cliente pode bloquear pelo app em Cartões > Bloquear. Compras já autorizadas podem ainda aparecer na fatura."
+  },
+  {
+    "id": "cartao-perda",
+    "title": "Cartão perdido ou roubado",
+    "topic": "cartao",
+    "content": "Em caso de perda ou roubo, bloqueie o cartão imediatamente e solicite segunda via se necessário. Transações não reconhecidas devem ser contestadas em até 90 dias. O banco analisa o caso e pode estornar compras fraudulentas após investigação."
+  },
+  {
+    "id": "cartao-fatura",
+    "title": "Fatura e vencimento do cartão",
+    "topic": "cartao",
+    "content": "A fatura fecha na data de vencimento escolhida no cadastro. Pagamento até o vencimento evita juros rotativos. Pagamento mínimo gera encargos sobre o saldo restante. O cliente vê PDF da fatura no app e pode pagar por boleto, débito em conta ou PIX da fatura."
+  },
+  {
+    "id": "cancelamento-conta",
+    "title": "Como cancelar conta corrente",
+    "topic": "cancelamento",
+    "content": "Cancelamento exige saldo zerado, cartões cancelados ou bloqueados, débitos automáticos encerrados e chaves PIX removidas. O pedido gera um protocolo. Prazo típico de conclusão é de 5 a 10 dias úteis após a checklist. Conta conjunta exige autorização de todos os titulares."
+  },
+  {
+    "id": "cancelamento-saldo",
+    "title": "Saldo remanescente no encerramento",
+    "topic": "cancelamento",
+    "content": "Não é possível encerrar conta com saldo positivo sem indicar conta de destino para transferência residual. Saldo negativo deve ser quitado antes. Tarifas pendentes são descontadas no fechamento. O comprovante de encerramento fica disponível no app após conclusão."
+  },
+  {
+    "id": "tarifas-pacote",
+    "title": "Pacote de serviços e tarifas",
+    "topic": "tarifas",
+    "content": "A manutenção de conta pode ser isenta conforme regras do pacote, como saldo médio ou investimentos vinculados. Tarifas de TED, DOC e saques excedentes aparecem na tabela de preços do site. O cliente consulta tarifas cobradas no extrato detalhado."
+  },
+  {
+    "id": "atendimento-horario",
+    "title": "Horário do atendimento digital",
+    "topic": "atendimento",
+    "content": "O chat digital responde perguntas frequentes 24 horas por dia. Operações sensíveis podem exigir confirmação adicional em horário comercial. Para falar com humano, peça atendente no chat ou use o telefone da central no verso do cartão."
+  },
+  {
+    "id": "seguranca-senha",
+    "title": "Senha e autenticação",
+    "topic": "seguranca",
+    "content": "O banco nunca pede senha completa por chat, e-mail ou telefone. Biometria e token do aplicativo protegem transferências. Em suspeita de invasão, bloqueie o acesso e troque a senha em canal oficial."
+  },
+  {
+    "id": "contestacao",
+    "title": "Contestação de transação",
+    "topic": "cartao",
+    "content": "Transações contestadas ficam em análise por até 45 dias. Durante o processo o valor pode aparecer como crédito provisório na fatura. O cliente deve descrever o motivo e anexar evidências quando solicitado."
+  },
+  {
+    "id": "investimentos-resgate",
+    "title": "Resgate antes de cancelar conta",
+    "topic": "cancelamento",
+    "content": "Investimentos e poupança vinculados precisam ser resgatados ou transferidos antes do encerramento da conta corrente. Alguns produtos têm D+1 ou mais para liquidação. O cancelamento só segue após confirmação de saldo zero em todos os produtos."
+  },
+  {
+    "id": "ted-doc",
+    "title": "TED e DOC",
+    "topic": "transferencias",
+    "content": "TED no mesmo dia útil se enviada dentro do horário bancário. DOC pode compensar no dia seguinte. PIX é a opção mais rápida para transferências imediatas entre pessoas. Tarifas dependem do pacote contratado."
+  },
+  {
+    "id": "boleto-lote",
+    "title": "Lote de boletos",
+    "topic": "boletos",
+    "content": "Um lote de boletos pode ser enviado por planilha ou por XML de NF-e. O assistente só monta a proposta com quantidade, total e origem do arquivo. A emissão acontece no core depois que um usuário com alçada confirma com a senha transacional. Boleto vencido não entra no lote."
+  },
+  {
+    "id": "open-finance",
+    "title": "Open Finance para empresas",
+    "topic": "open-finance",
+    "content": "Open Finance permite consultar saldo em outro banco e iniciar uma transferência a partir de um consentimento ativo. Sem consentimento, a proposta fica bloqueada até o cliente autorizar o vínculo na tela. O modelo de linguagem não move o dinheiro: ele só descreve a operação para o cliente confirmar."
+  },
+  {
+    "id": "alcada",
+    "title": "Alçada e senha transacional",
+    "topic": "seguranca",
+    "content": "Operador confirma operações até o limite da alçada. Acima disso a proposta fica pendente de um gestor. Toda execução pede a senha transacional já usada nas jornadas do canal. O chat nunca pede a senha completa em texto livre: a confirmação acontece num componente nativo da tela."
+  }
+]

@@ -1,0 +1,81 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: canal
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-canal}
+      POSTGRES_DB: canal
+    ports:
+      - "5434:5432"
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      - ./infra/postgres/init.sql:/docker-entrypoint-initdb.d/001-init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U canal -d canal"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  rabbitmq:
+    image: rabbitmq:4-management
+    restart: unless-stopped
+    environment:
+      RABBITMQ_DEFAULT_USER: ${RABBITMQ_USER:-canal}
+      RABBITMQ_DEFAULT_PASS: ${RABBITMQ_PASSWORD:-canal}
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    volumes:
+      - rabbitmq-data:/var/lib/rabbitmq
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  agent:
+    build:
+      context: .
+      dockerfile: apps/py/Dockerfile
+    restart: unless-stopped
+    environment:
+      BFF_URL: http://bff:5080
+      INTERNAL_KEY: ${INTERNAL_KEY:?Defina INTERNAL_KEY no arquivo .env}
+      RAG_MIN_SCORE: ${RAG_MIN_SCORE:-0.20}
+    ports:
+      - "8000:8000"
+
+  bff:
+    build:
+      context: .
+      dockerfile: apps/bff/Banco.Canal/Dockerfile
+    restart: unless-stopped
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      Agent__Url: http://agent:8000
+      Internal__Key: ${INTERNAL_KEY:?Defina INTERNAL_KEY no arquivo .env}
+      Jwt__Key: ${JWT_KEY:?Defina JWT_KEY no arquivo .env}
+      Cors__Origins__0: http://localhost:8080
+      RABBITMQ_URL: amqp://${RABBITMQ_USER:-canal}:${RABBITMQ_PASSWORD:-canal}@rabbitmq:5672
+    ports:
+      - "5080:5080"
+    depends_on:
+      agent:
+        condition: service_started
+      rabbitmq:
+        condition: service_healthy
+
+  web:
+    build:
+      context: .
+      dockerfile: apps/web/Dockerfile
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    depends_on:
+      - bff
+
+volumes:
+  postgres-data:
+  rabbitmq-data:

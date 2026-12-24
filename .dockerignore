@@ -1,0 +1,13 @@
+.git
+.github
+.env
+**/.venv
+**/__pycache__
+**/.pytest_cache
+**/node_modules
+**/bin
+**/obj
+**/dist
+*.log
+htmlcov
+coverage.xml
